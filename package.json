@@ -25,8 +25,8 @@
 		"react": ">=19.0.0"
 	},
 	"devDependencies": {
-		"@lix-js/kysely": "workspace:*",
-		"@lix-js/sdk": "workspace:*",
+		"@lix-js/kysely": "*",
+		"@lix-js/sdk": "*",
 		"@testing-library/react": "^16.3.0",
 		"@types/react": "^19.1.8",
 		"@vitest/coverage-v8": "^3.2.4",
